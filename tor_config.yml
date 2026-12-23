@@ -1,6 +1,7 @@
 baseURL: 'http://optoutkoplzfgs7wl3gkg5nmtrrs7ki6ljcguf7c4w7rdsrtozlghxad.onion/'
 publishDir: tor
 title: Opt Out Podcast
+locale: en-us
 theme: PaperMod
 
 enableRobotsTXT: true
